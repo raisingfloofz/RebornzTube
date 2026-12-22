@@ -65,7 +65,7 @@ def main():
         time.sleep(.15)
     for v in videos:
         seconds=v.get('durationSeconds')
-        v['videoType']='full' if isinstance(seconds,int) and seconds>60 else 'short' if isinstance(seconds,int) else 'unknown'
+        v['videoType']='full' if isinstance(seconds,int) and seconds>180 else 'short' if isinstance(seconds,int) and seconds<=60 else 'unknown'
     payload={'updatedAt':datetime.now(timezone.utc).isoformat(),'channels':channels,'videos':videos}
     if not any(c['id'] for c in channels):
         raise RuntimeError('No public channels resolved; check YouTube access and channel IDs')
