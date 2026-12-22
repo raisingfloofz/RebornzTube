@@ -5,7 +5,7 @@ from pathlib import Path
 from datetime import datetime, timezone
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'videos.json'
-HANDLES=['raisingfloofz','Vicky_and_her_Essas','Wobbles_Essa','OliPaws_ESSA','CuddlyHowlers','KodaESSAS','Sharky-sharks5892','Sharkiepawz-YT','Those-fluffy-pupz-q6r']
+HANDLES=['sweetborns.2','thedollsarentreal']
 HEADERS={'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36','Accept-Language':'en-US,en;q=0.9'}
 def fetch(url):
     with urllib.request.urlopen(urllib.request.Request(url,headers=HEADERS),timeout=22) as r:return r.read().decode('utf-8','replace')
@@ -34,7 +34,7 @@ def main():
         prior=oldch.get(handle.lower(),{})
         channel={'handle':handle,'id':prior.get('id',''),'name':prior.get('name',handle),'avatar':prior.get('avatar',''),'featured':True}
         try:
-            page=fetch('https://www.youtube.com/@'+urllib.parse.quote(handle,safe='_-'))
+            page=fetch('https://www.youtube.com/@'+urllib.parse.quote(handle,safe='_.-'))
             m=re.search(r'"(?:channelId|externalId)":"(UC[a-zA-Z0-9_-]{22})"',page) or re.search(r'https://www.youtube.com/channel/(UC[a-zA-Z0-9_-]{22})',page)
             if m:channel['id']=m.group(1)
             m=re.search(r'<meta\s+property="og:title"\s+content="([^"]+)',page)
@@ -67,6 +67,8 @@ def main():
         seconds=v.get('durationSeconds')
         v['videoType']='full' if isinstance(seconds,int) and seconds>60 else 'short' if isinstance(seconds,int) else 'unknown'
     payload={'updatedAt':datetime.now(timezone.utc).isoformat(),'channels':channels,'videos':videos}
+    if not any(c['id'] for c in channels):
+        raise RuntimeError('No public channels resolved; check YouTube access and channel IDs')
     OUT.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n')
     print('Saved',len(videos),'videos;',sum(bool(c['id']) for c in channels),'resolved channels;',sum(v['videoType']=='unknown' for v in videos),'unclassified')
 if __name__=='__main__':main()
