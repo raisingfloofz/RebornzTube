@@ -1,4 +1,321 @@
 {
-  "channels": [],
-  "videos": []
+  "updatedAt": "2026-12-22T17:45:54.964085+00:00",
+  "channels": [
+    {
+      "handle": "sweetborns.2",
+      "id": "UCKaJABc-HGUo5RShkkQ5uog",
+      "name": "Sweet Borns",
+      "avatar": "https://yt3.googleusercontent.com/c3Kgew-6YZy-1_CoWqSZTnf8MQNfCFIk2_SamS_QhgTc1jRnAraX_1fWSsgNOAK6oqXTKf7kcww=s900-c-k-c0x00ffffff-no-rj",
+      "featured": true
+    },
+    {
+      "handle": "thedollsarentreal",
+      "id": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "name": "thedollsarentreal",
+      "avatar": "https://yt3.googleusercontent.com/v0eHaDpU6mc6LoYyWmPkfkkY2Tw_Rv--JJelNmPmwtUNgy8WsNWB_pZ4kMpU-EzUlas00VC3Gw=s900-c-k-c0x00ffffff-no-rj",
+      "featured": true
+    }
+  ],
+  "videos": [
+    {
+      "id": "yT0g3BR66UU",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "I have three moneys left 🥴 #baby #fakebaby #money #hobby #relatable #poor #imbroke #collector #cute",
+      "published": "2026-12-22T15:12:31+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/yT0g3BR66UU/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "y-5w_eYQgyQ",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "it's so cold today! 🥶 #fakebaby #baby #dance #snowday #snowfall #adorable #mybaby #music #christmas",
+      "published": "2026-12-21T20:19:13+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/y-5w_eYQgyQ/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "-c5us8WRw1o",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "I think he's a little excited! 😭 #fakebaby #baby #excitement #christmas #babyboy #dance #babydance",
+      "published": "2026-12-21T19:15:59+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/-c5us8WRw1o/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "a2EjLKn-U5c",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "he loved the babies 🤭😂 #fakebaby #baby #adorable #dadandbaby #cute #cutebaby #love #mylove #little",
+      "published": "2026-12-21T16:38:59+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/a2EjLKn-U5c/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "b_CWehZSadU",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "Rennie and her dada!! 🤭 #fakebaby #baby #cute #adorable #dadandbaby #babygirl #dad #love #cutebaby",
+      "published": "2026-12-20T22:44:11+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/b_CWehZSadU/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "8-nBQuG619Q",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "WE ARE SO EXCITED!! 😝 #excited #fakebaby #adorable #baby #love #dance #imsohappy #mylove",
+      "published": "2026-12-20T13:22:43+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/8-nBQuG619Q/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "kq1Je38HZNA",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "Shaya is one of my favorite babies I've created 🤍 #reborn #rebornart #babylove #fakebaby #hobby",
+      "published": "2026-12-19T18:48:40+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/kq1Je38HZNA/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "lZXorUOvRS4",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "WE ARE SO EXCITED! 😛 #baby #fakebaby #cute #adorable #dance #excited #love #imsohappy #cutebaby",
+      "published": "2026-12-19T15:45:50+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/lZXorUOvRS4/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "ySjGTXA9tVE",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "me and Rory are having fun outside! ❄️ #baby #fakebaby #cute #adorable #snow #snowday #love #dance",
+      "published": "2026-12-19T14:11:32+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/ySjGTXA9tVE/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "epKtjaaq6nw",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "Sylvie the diva! 😜 #baby #babygirl #adorable #love #dance #cute #fakebaby #cutebaby #littlelove",
+      "published": "2026-12-18T16:48:55+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/epKtjaaq6nw/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "i59w5ioKS8g",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "one more week!! ⭐ #baby #fakebaby #christmas #siliconereborn #cute #adorable #dance #love #babyboy",
+      "published": "2026-12-18T15:03:33+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/i59w5ioKS8g/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "T5Nsl1mlTU4",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "Thomas is in the Christmas spirit! 😝 #baby #fakebaby #christmas #cute #dance #christmasspecial",
+      "published": "2026-12-17T21:02:15+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/T5Nsl1mlTU4/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "hIZ1-F61Wz8",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "SHE'S READY! 😝🎄 #baby #fakebaby #christmas #outfit #ootd #transition #adorable #babygirl #dance",
+      "published": "2026-12-17T15:55:36+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/hIZ1-F61Wz8/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "BvQmBgoUsC4",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "My 5 Year Old Woke Up With an Attitude #dollmom",
+      "published": "2026-12-16T20:21:32+00:00",
+      "description": "My 5 Year Old Woke Up With an Attitude\n\n#rebornskit\n#dollmom\n#reborndoll\n#thedollsarentreal",
+      "thumbnail": "https://i.ytimg.com/vi/BvQmBgoUsC4/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "_MmpraaqDVo",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "Christmas is about giving ❤️ #baby #babygirl #fakebaby #christmas #siliconereborn #goodbye #iloveyou",
+      "published": "2026-12-16T17:22:42+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/_MmpraaqDVo/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "ToYnbds8ZxU",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "Snow days are overrated",
+      "published": "2026-12-15T19:00:24+00:00",
+      "description": "Snow days are overrated \n\n#reborndoll\n#rebornskit\n#junethedoll\n#dollmom",
+      "thumbnail": "https://i.ytimg.com/vi/ToYnbds8ZxU/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "U0LLyqlRnfQ",
+      "channelId": "UCKaJABc-HGUo5RShkkQ5uog",
+      "handle": "sweetborns.2",
+      "title": "I just want to go home",
+      "published": "2026-12-15T05:41:09+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/U0LLyqlRnfQ/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "vAA2ARgAM8c",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "PACKING MY REBORN DOLLS FOR A CHRISTMAS VACATION! ",
+      "published": "2026-12-12T15:00:09+00:00",
+      "description": "The suitcases are out, the snowsuits are ready and the girls and Gina are packing for a winter getaway to Grandmas in Minnesota before Christmas. Between deciding what to pack, preparing baby Louis for the cold weather and a few disagreements along the way, packing proves to be quite the adventure! Naturally their neighbor June makes herself comfortable and offers her own amusing commentary on the entire process.\n\nGina will join the premiere \n\n#reborn \n#reborndoll \n#rebornpacking\n#morningroutine",
+      "thumbnail": "https://i.ytimg.com/vi/vAA2ARgAM8c/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "j95tFSNKbwU",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "MY NEIGHBOR'S TODDLER IS ON THE NAUGHTY LIST! #rebornskit",
+      "published": "2026-12-10T18:00:25+00:00",
+      "description": "MY NEIGHBOR'S TODDLER IS ON THE NAUGHTY LIST! \n\n\n#rebornskit \n#reborndoll\n#thedollsarentreal\n#rebornbaby",
+      "thumbnail": "https://i.ytimg.com/vi/j95tFSNKbwU/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "J693D4CuaQU",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "thedollsarentreal is live!",
+      "published": "2026-12-10T01:07:13+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/J693D4CuaQU/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "KXxJdLL47QU",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "MY NEIGHBOR NEVER KNOCKS! #reborn",
+      "published": "2026-12-09T18:33:24+00:00",
+      "description": "MY NEIGHBOR NEVER KNOCKS! June has no boundaries. 🤦‍♀️\n\n#reborn\n#reborndolls\n#rebornjune\n#thedollsarentreal\n#rebornroleplay",
+      "thumbnail": "https://i.ytimg.com/vi/KXxJdLL47QU/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "adQalFeX_1s",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "ESCAPE THE WINTER COLD AND JOIN MY REBORN DOLLS FOR A COMPILATION OF OUR FAVORITE POOL DAYS!",
+      "published": "2026-12-08T19:00:11+00:00",
+      "description": "Escape the winter cold and enjoy a compilation of our favorite pool days! From picking suits to peaceful moments with babies, let’s revisit some summertime memories with the dolls. \n\n#Reborndoll\n#thedollsarentreal\n#dollmom\n#rebornroleplay \n#rebornpoolday\n#siliconebaby\n#rebornroutine",
+      "thumbnail": "https://i.ytimg.com/vi/adQalFeX_1s/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "MtVdJvDbIFM",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "PACK MY REBORN DOLL’S OVERNIGHT BAG WITH ME",
+      "published": "2026-12-05T17:00:00+00:00",
+      "description": "PACK MY REBORN DOLL’S OVERNIGHT BAG WITH ME \n\n#reborn\n#packing\n#rebornnursery \n#dollmom",
+      "thumbnail": "https://i.ytimg.com/vi/MtVdJvDbIFM/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "pXiaCUk6rpQ",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "MY REBORN DOLL ADELIA IS HOME FROM THE HOSPITAL 🏥 ",
+      "published": "2026-12-04T19:00:16+00:00",
+      "description": "Bed rest has turned my reborn kid Adelia into one bossy patient! Between her endless demands, Pippa’s antics and decorating the Christmas tree, Gina certainly has her hands full!\n\nWho is Gina? She’s a digital creator, writer and character performer bringing fictional families to life through original storytelling, humor and the art of reborn dolls.\n\n\n#reborn\n#reborndoll\n#Rebornroleplay \n#thedollsarentreal",
+      "thumbnail": "https://i.ytimg.com/vi/pXiaCUk6rpQ/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "AQhi2Ul88N4",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "Dressing My 43” Reborn Doll, Bianca! #reborn #reborndoll #dollmom",
+      "published": "2026-12-03T19:00:38+00:00",
+      "description": "Dressing My 43” Reborn Doll, Bianca!\n\nWant to watch what Bianca’s watching? Check out her previous slumber party adventures here! 👇\n\nPart 1: https://youtu.be/vzAtJSb8Js4?is=YOOfE8NUNP0uNd7-\n\nPart 2: https://youtu.be/BU9RvdJwSus?is=ujaefdL3jmQHPIeU\n\n#reborn\n#reborndoll\n#dollmom\n#thedollsarentreal\n#dressingreborndoll\n#reborncollector\n#rebornshorts",
+      "thumbnail": "https://i.ytimg.com/vi/AQhi2Ul88N4/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "QxghMMAIUM0",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "CLOSED: REBORN DOLL BOX OPENING & GIVEAWAY! 🎁🎉 CELEBRATING 400K SUBSCRIBERS ",
+      "published": "2026-12-01T19:00:39+00:00",
+      "description": "In celebration of reaching 400,000 subscribers I’m giving away a beautiful, authentic reborn doll! Join me for an exciting box opening as I reveal this very special doll and share all the details on how you can enter for a chance to become her new owner. Please watch the entire video for eligibility requirements, entry instructions and giveaway details. \n\nThis worldwide giveaway is my way of expressing my heartfelt gratitude for your continued love, loyalty and support of The Dolls Aren’t Real. ",
+      "thumbnail": "https://i.ytimg.com/vi/QxghMMAIUM0/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "A21CsYasHuw",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "I ADOPTED A REAL TODDLER?! 😱 AN ADOPTION STORY & HOMECOMING FOR MY SILICONE TODDLER BOY",
+      "published": "2026-11-27T19:00:13+00:00",
+      "description": "An unexpected trip to the airport turns into the sweetest surprise as I welcome home my new silicone toddler boy! Join me for his adoption story, a Target haul and a heartwarming afternoon of getting him settled into his new home, complete with playtime, nap time and his very first meal in the nursery.\n\n#siliconebaby #thedollsarentreal #rebornbaby #dollmom #reborn #rebornshoppinghaul #reborncollection",
+      "thumbnail": "https://i.ytimg.com/vi/A21CsYasHuw/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "ZXDnNI6aBEE",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "REBORN PIPPA’S MIDDLE OF THE NIGHT WAKE UP TURNS INTO A LONG NIGHT WITH BABY LAYLA TOO!",
+      "published": "2026-11-24T19:00:08+00:00",
+      "description": "It’s a restless night in Gina’s reborn nursery when little Pippa wakes up missing her big sister, Adelia. And just when things start to settle down, baby Layla wakes up too! Join us for a middle of the night routine filled with cuddles, a bedtime snack, warm milk and a special get well card for Adelia.\n\n#reborns\n#reborndolls\n#thedollsarentreal\n#dollmom\n#siliconebaby\n#eveningroutine\n#rebornroleplay",
+      "thumbnail": "https://i.ytimg.com/vi/ZXDnNI6aBEE/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "QD3_MYO_I88",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "MY REBORN JUNE HAS A SHOCKING PLAN FOR OUR SCHOOL MORNING ROUTINE ",
+      "published": "2026-11-20T19:00:11+00:00",
+      "description": "It’s a busy school morning routine in Gina’s reborn nursery. Join Reborns June, Polly and silicone baby Leo for a morning complete with breakfast, getting dressed, packing lunches and a little unexpected drama! June has come up with what she believes is a brilliant plan for school but mom isn’t quite as impressed. Between June’s clever remarks, Polly’s adorable antics and caring for baby Leo, there’s never a dull moment in the nursery!\n\n#dollmom #reborn #reborndoll #siliconebaby #morningroutine",
+      "thumbnail": "https://i.ytimg.com/vi/QD3_MYO_I88/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "dUOyVbKH5ho",
+      "channelId": "UCjEpfGKX9gw-5ag3R8cs-_w",
+      "handle": "thedollsarentreal",
+      "title": "OPENING FAN MAIL WITH MY REBORN DOLLS",
+      "published": "2026-11-17T18:00:20+00:00",
+      "description": "Join Gina and her reborns as we open an incredible assortmnet of fan mail. Thoughtul gifts and wonderful surprises from sweet letters to packages filled with goodies for both the dolls and Gina. We are overwhelmed by your kindness and generosity. Thank you for making us feel so loved. 🥰",
+      "thumbnail": "https://i.ytimg.com/vi/dUOyVbKH5ho/hqdefault.jpg",
+      "videoType": "unknown"
+    }
+  ]
 }
